@@ -1,3 +1,8 @@
-
-"name": "prophetic-hadiths", "main": "src/index.js", "compatibility_date": "2026-01-01", "assets": { "directory": "." } }
-Verification: يظهر داخل wrangler.jsonc السطر "directory": "." محفوظاً في فرع main.
+{
+  "name": "prophetic-hadiths",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "."
+  }
+}
